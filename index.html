@@ -144,7 +144,7 @@
           <article class="skill-card">
             <div class="icon">01</div>
             <h3>Programming & Analytics</h3>
-            <p>Python, SQL, Pandas, Jupyter Notebook, statistical analysis, data cleaning, and feature engineering.</p>
+            <p>Python, SQL (CTEs, joins, window functions), SQLite, Pandas, Jupyter Notebook, statistical analysis, data cleaning, and feature engineering.</p>
           </article>
 
           <article class="skill-card">
@@ -181,9 +181,41 @@
         </div>
 
         <div class="projects-grid">
+
           <article class="project-card featured">
             <div class="project-top">
               <span class="project-number">01</span>
+              <span class="project-type">SQL · Python · Power BI</span>
+            </div>
+
+            <img class="project-visual" src="assets/projects/ev-charging.png" alt="EV Charging Infrastructure project visual">
+            <h3>EV Charging Infrastructure</h3>
+            <p class="project-subtitle">Washington State Demand & Capacity Analysis</p>
+            <p>
+              Matched 280,131 EV registrations to 3,014 public charging stations across Washington.
+              Found that 59% of cities with EVs have no public charger, and 60 cities have more than
+              50 EVs per port, needing about 1,040 more ports. Rebuilt the city analysis in SQL with
+              CTEs, joins and window functions.
+            </p>
+
+            <div class="project-stats">
+              <span><strong>280K+</strong> EVs</span>
+              <span><strong>8,422</strong> public ports</span>
+              <span><strong>60</strong> priority cities</span>
+            </div>
+
+            <div class="tags">
+              <span>SQL</span><span>Python</span><span>Power BI</span><span>OLS</span>
+            </div>
+
+            <a class="project-link" href="https://github.com/VaishnaviChandalada/ev-charging-infrastructure-analytics" target="_blank" rel="noopener">
+              Explore project →
+            </a>
+            <a class="project-link demo-link" href="https://github.com/VaishnaviChandalada/ev-charging-sql-analysis" target="_blank" rel="noopener">View SQL analysis →</a>
+          </article>
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">02</span>
               <span class="project-type">AI Governance · Streamlit</span>
             </div>
 
@@ -196,13 +228,13 @@
             </p>
 
             <div class="project-stats">
-              <span><strong>30</strong> workflows</span>
-              <span><strong>62.6</strong> governance score</span>
-              <span><strong>4</strong> high-risk workflows</span>
+              <span><strong>30</strong> simulated workflows</span>
+              <span><strong>9</strong> dashboard sections</span>
+              <span><strong>7</strong> departments</span>
             </div>
 
             <div class="tags">
-              <span>Python</span><span>Streamlit</span><span>SQL</span><span>Plotly</span><span>ReportLab</span>
+              <span>Python</span><span>Streamlit</span><span>Plotly</span><span>ReportLab</span>
             </div>
 
             <a class="project-link" href="https://github.com/VaishnaviChandalada/OrchAIstra" target="_blank" rel="noopener">
@@ -213,7 +245,7 @@
 
           <article class="project-card">
             <div class="project-top">
-              <span class="project-number">02</span>
+              <span class="project-number">03</span>
               <span class="project-type">Machine Learning · Marketing Analytics</span>
             </div>
 
@@ -221,12 +253,14 @@
             <h3>Movie Industry Analytics</h3>
             <p class="project-subtitle">Profitability Analysis & Prediction</p>
             <p>
-              Analyzed more than 5,400 movies to identify profitability drivers and built
-              regression, decision tree, and neural network models to predict movie profits.
+              Analyzed 5,423 movies with inflation-adjusted budgets to find what drives profit.
+              The median film lost about $2M after inflation, and audience votes tracked profit
+              most closely. A tuned decision tree beat a neural network at predicting profit.
             </p>
 
             <div class="project-stats">
-              <span><strong>5,410</strong> movies</span>
+              <span><strong>5,423</strong> movies</span>
+              <span><strong>0.63</strong> votes–profit correlation</span>
               <span><strong>3</strong> predictive models</span>
             </div>
 
@@ -240,41 +274,12 @@
           </article>
 
           <article class="project-card">
-            <div class="project-top">
-              <span class="project-number">03</span>
-              <span class="project-type">Power BI · Infrastructure Analytics</span>
-            </div>
-
-            <img class="project-visual" src="assets/projects/ev-charging.png" alt="EV Charging Infrastructure project visual">
-            <h3>EV Charging Infrastructure</h3>
-            <p class="project-subtitle">Washington State Demand & Capacity Analysis</p>
-            <p>
-              Evaluated EV registrations, charging capacity, geographic gaps, and high-strain
-              cities to support data-driven infrastructure investment decisions.
-            </p>
-
-            <div class="project-stats">
-              <span><strong>280K+</strong> EVs</span>
-              <span><strong>9,342</strong> ports</span>
-              <span><strong>54</strong> priority cities</span>
-            </div>
-
-            <div class="tags">
-              <span>Power BI</span><span>Python</span><span>Excel</span><span>OLS</span>
-            </div>
-
-            <a class="project-link" href="https://github.com/VaishnaviChandalada/ev-charging-infrastructure-analytics" target="_blank" rel="noopener">
-              Explore project →
-            </a>
-          </article>
-
-          <article class="project-card">
             <div class="project-top"><span class="project-number">04</span><span class="project-type">Regression · Social Media Analytics</span></div>
             <img class="project-visual" src="assets/projects/instagram-analytics.png" alt="Instagram Engagement Analytics project visual">
             <h3>Instagram Engagement Analytics</h3>
             <p class="project-subtitle">Engagement Drivers & Regression Modeling</p>
-            <p>Analyzed 19,681 Instagram posts and used OLS regression and VIF diagnostics to identify the creator, caption, timing, and posting factors influencing engagement.</p>
-            <div class="project-stats"><span><strong>19,681</strong> posts</span><span><strong>OLS</strong> modeling</span></div>
+            <p>Analyzed 19,681 Instagram posts and used OLS regression and VIF diagnostics to identify what drives engagement. Each extra hashtag was linked to about 36 fewer likes, while night posts drew about 190 more than afternoon posts.</p>
+            <div class="project-stats"><span><strong>19,681</strong> posts</span><span><strong>55%</strong> of likes explained</span></div>
             <div class="tags"><span>Python</span><span>Pandas</span><span>Statsmodels</span><span>Scikit-learn</span></div>
             <a class="project-link" href="https://github.com/VaishnaviChandalada/instagram-engagement-analytics" target="_blank" rel="noopener">Explore project →</a>
           </article>
@@ -288,13 +293,12 @@
             <div class="project-stats"><span><strong>Smart</strong> contracts</span><span><strong>Web3</strong> workflows</span></div>
             <div class="tags"><span>TypeScript</span><span>Solidity</span><span>Next.js</span><span>Blockchain</span></div>
             <a class="project-link" href="https://github.com/VaishnaviChandalada/fractionalestatefinals" target="_blank" rel="noopener">Explore project →</a>
-          </article>
-        </div>
+          </article></div>
       </div>
     </section>
 
 
-    <section class="section alt" id="experience"><div class="container"><p class="section-label">EXPERIENCE & TIMELINE</p><h2 class="section-title">A growing path across business, analytics, and digital technology.</h2><div class="timeline"><article><span>2023</span><div><h3>SEO Intern · Techisor</h3><p>Keyword research, on-page SEO, backlinks, Google Analytics, and Search Console.</p></div></article><article><span>2024</span><div><h3>BBA Graduate · Alliance University</h3><p>E-commerce and Digital Marketing; served as Class Representative.</p></div></article><article><span>2025</span><div><h3>MBA Business Analytics · WPI</h3><p>Business intelligence, financial analytics, AI, strategy, and blockchain coursework.</p></div></article><article><span>2026</span><div><h3>WPI MakerBucks Funding Recipient</h3><p>Received project funding support for OrchAIstra.</p></div></article><article><span>2026</span><div><h3>Seeking Full-Time Roles</h3><p>Business Analyst, Data Analyst, BI Analyst, Analytics Consulting, and AI Governance.</p></div></article></div></div></section>
+    <section class="section alt" id="experience"><div class="container"><p class="section-label">EXPERIENCE & TIMELINE</p><h2 class="section-title">A growing path across business, analytics, and digital technology.</h2><div class="timeline"><article><span>2023</span><div><h3>SEO Intern · Techisor</h3><p>Keyword research, on-page SEO, backlinks, Google Analytics, and Search Console.</p></div></article><article><span>2024</span><div><h3>BBA Graduate · Alliance University</h3><p>E-commerce and Digital Marketing; served as Class Representative.</p></div></article><article><span>2025</span><div><h3>MBA Business Analytics · WPI</h3><p>Business intelligence, financial analytics, AI, strategy, and blockchain coursework.</p></div></article><article><span>2026</span><div><h3>WPI MakerBucks Funding Recipient</h3><p>Received project funding support for OrchAIstra.</p></div></article><article><span>2026</span><div><h3>Administrative Assistant · FinTech Frontiers Conference, WPI</h3><p>Chaired 3 of 6 paper sessions at a two-day international conference and coordinated presenter communication.</p></div></article><article><span>2026</span><div><h3>FinTech Lab Assistant · WPI</h3><p>Retrieve stock and market data from the Bloomberg Terminal for student equity research projects.</p></div></article><article><span>2026</span><div><h3>Seeking Full-Time Roles</h3><p>Business Analyst, Data Analyst, BI Analyst, Analytics Consulting, and AI Governance.</p></div></article></div></div></section>
 
     <section class="section" id="certifications"><div class="container"><p class="section-label">CERTIFICATIONS</p><h2 class="section-title">Continuous learning across analytics and business.</h2><div class="cert-grid"><article><h3>Power BI: Working Together with ChatGPT</h3><p>LinkedIn Learning</p></article><article><h3>Financial Analysis for Startups</h3><p>Coursera</p></article><article><h3>Brand and Product Management</h3><p>Coursera</p></article><article><h3>Digital Marketing</h3><p>Coursera</p></article><article><h3>Corporate Strategies</h3><p>Coursera</p></article><article><h3>Research Methodologies</h3><p>Coursera</p></article></div></div></section>
 

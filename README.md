@@ -27,7 +27,7 @@ An AI governance and orchestration platform that enables organizations to monito
 - Workflow Registry
 - Risk Heatmaps
 
-**Technologies:** Python, Streamlit, SQL, Plotly, Pandas, ReportLab
+**Technologies:** Python, Streamlit, Plotly, Pandas, ReportLab
 
 🔗 GitHub: https://github.com/VaishnaviChandalada/OrchAIstra
 
@@ -39,12 +39,16 @@ An AI governance and orchestration platform that enables organizations to monito
 Analyzed Washington State EV infrastructure to identify underserved regions and recommend charging station expansion using statistical modeling and business intelligence.
 
 **Highlights**
-- 280,000+ EV registrations analyzed
-- 3,000+ charging ports
-- 54 priority cities identified
+- 280,131 EV registrations matched to 3,014 public charging stations (8,422 ports)
+- 59% of cities with EVs have no public charger
+- 60 priority cities with more than 50 EVs per port
 - Regression model (R² = 0.879)
+- City analysis rebuilt in SQL with CTEs, joins and window functions
 
-**Technologies:** Python, Power BI, Pandas, Statsmodels
+**Technologies:** SQL (SQLite), Python, Power BI, Pandas, Statsmodels
+
+🔗 GitHub: https://github.com/VaishnaviChandalada/ev-charging-infrastructure-analytics  
+🔗 SQL analysis: https://github.com/VaishnaviChandalada/ev-charging-sql-analysis
 
 ---
 
